@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #ffdde1, #ee9ca7);
+            text-align: center;
+            color: #333;
+        }
+        header {
+            padding: 40px 20px;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.2em;
+            max-width: 700px;
+            margin: 0 auto 20px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        .message {
+            background: white;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 800px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .heart {
+            font-size: 2em;
+            animation: heartbeat 1s infinite;
+        }
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        footer {
+            padding: 20px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body><header>
+    <h1>Please Forgive Me ❤️</h1>
+    <p>Baby maaf kardo please… I love uh lot. You mean the world to me and I never want to hurt you. I'm truly sorry from the bottom of my heart.</p>
+</header><section class="gallery">
+    <img src="C:\Users\Lenovo\OneDrive\Pictures\Camera Roll\WhatsApp Image 2026-02-12 at 2.29.21 AM.jpeg" alt="Memory 1">
+    <img src="C:\Users\Lenovo\OneDrive\Pictures\Camera Roll\WhatsApp Image 2026-02-12 at 2.29.22 AM.jpeg" alt="Memory 2">
+    <img src="C:\Users\Lenovo\OneDrive\Pictures\Camera Roll\WhatsApp Image 2026-02-12 at 2.29.23 AM.jpeg" alt="Memory 3">
+    <img src="C:\Users\Lenovo\OneDrive\Pictures\Camera Roll\WhatsApp Image 2026-02-12 at 2.29.24 AM.jpeg" alt="Memory 4">
+    <img src="C:\Users\Lenovo\OneDrive\Pictures\Camera Roll\WhatsApp Image 2026-02-12 at 2.29.25 AM.jpeg" alt="Memory 5">
+    <img src="C:\Users\Lenovo\OneDrive\Pictures\Camera Roll\WhatsApp Image 2026-02-12 at 2.29.24 AM (1).jpeg" alt="Memory 6">
+    <img src="C:\Users\Lenovo\OneDrive\Pictures\Camera Roll\WhatsApp Image 2026-02-12 at 2.29.22 AM (1).jpeg" alt="Memory 7">
+</section><div class="message">
+    <h2>My Apology 💖</h2>
+    <p>
+        I know I made a mistake and I regret it deeply. You are so special to me, and I never want to lose you. 
+        Every smile of yours means everything to me. Please baby maaf kardo… I promise to be better, 
+        to understand you more, and to always value our love.
+    </p>
+    <div class="heart">❤️</div>
+</div><div style="margin: 30px;">
+    <button id="forgiveBtn" style="
+        background: #ff4d6d;
+        color: white;
+        border: none;
+        padding: 15px 40px;
+        font-size: 1.2em;
+        border-radius: 50px;
+        cursor: pointer;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        transition: all 0.3s ease;
+        animation: pulse 1.5s infinite;
+    ">Forgive Me 💕</button>
+</div><style>
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+</style><script>
+const btn = document.getElementById("forgiveBtn");
+
+btn.addEventListener("mouseover", function() {
+    btn.style.transform = "scale(1.2)";
+});
+
+btn.addEventListener("mouseout", function() {
+    btn.style.transform = "scale(1)";
+});
+
+btn.addEventListener("click", function() {
+    btn.innerHTML = "Thank You Baby ❤️";
+    btn.style.background = "#28a745";
+
+    // Create multiple fireworks bursts
+    for (let i = 0; i < 5; i++) {
+        setTimeout(() => {
+            createFirework();
+        }, i * 400);
+    }
+
+    // Big Final Message
+    const bigLove = document.createElement("div");
+    bigLove.innerHTML = "I Love You Drishti ❤️";
+    bigLove.style.position = "fixed";
+    bigLove.style.top = "50%";
+    bigLove.style.left = "50%";
+    bigLove.style.transform = "translate(-50%, -50%) scale(0)";
+    bigLove.style.fontSize = "3.5em";
+    bigLove.style.fontWeight = "bold";
+    bigLove.style.color = "#ff004f";
+    bigLove.style.textShadow = "0 0 20px #ff99cc, 0 0 40px #ff4da6";
+    bigLove.style.zIndex = "9999";
+    bigLove.style.transition = "all 0.8s ease";
+    document.body.appendChild(bigLove);
+
+    setTimeout(() => {
+        bigLove.style.transform = "translate(-50%, -50%) scale(1)";
+    }, 100);
+
+    setTimeout(() => {
+        bigLove.style.transform = "translate(-50%, -50%) scale(1.2)";
+    }, 1200);
+});
+
+
+// Floating Hearts Animation
+function createHeart() {
+    const heart = document.createElement("div");
+    const elements = ["❤️", "💖", "💕", "Drishti ❤️"];
+    heart.innerHTML = elements[Math.floor(Math.random() * elements.length)];
+    heart.style.position = "fixed";
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.bottom = "-20px";
+    heart.style.fontSize = (Math.random() * 20 + 20) + "px";
+    heart.style.animation = "floatUp 4s linear forwards";
+    heart.style.pointerEvents = "none";
+    heart.style.fontWeight = "bold";
+    heart.style.color = `hsl(${Math.random() * 360}, 100%, 60%)`;
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 4000);
+}
+
+setInterval(createHeart, 500);
+
+</script><style>
+@keyframes floatUp {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+}
+</style><footer>
+    Made with love, only for you 💕
+</footer></body>
+</html>
